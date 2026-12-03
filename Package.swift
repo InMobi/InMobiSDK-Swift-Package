@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "InMobiSDK",
-            url: "https://dl.inmobi.com/inmobi-sdk/IM/InMobi-Ads-SDK-SPM-11.5.0.zip",
-            checksum: "52c37fc8b2de8a111b8f48f8c7b1f0dc76f94a3694f2d4f12b2b0d37eba792de"
+            url: "https://dl.inmobi.com/inmobi-sdk/IM/InMobi-Ads-SDK-SPM-11.6.0.zip",
+            checksum: "0483e6360a1f084cc94eb913a4a7ed52c71ccd5e35d687019e311aded89abdcf"
         )
     ]
 )
